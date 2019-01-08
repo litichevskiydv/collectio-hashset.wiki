@@ -13,4 +13,4 @@
     - [.`forEach(callback)`](forEach) : <code>undefined</code>
     - [.`entries()`](entries) : <code>Iterable.&lt;[any, any]&gt;</code>
     - [.`values()`](values) : <code>Iterable.&lt;any&gt;</code>
-    - [.`[Symbol.iterator]()`](values) : <code>Iterable.&lt;any&gt;</code>
+    - [.`[Symbol.iterator]()`](Symbol.iterator) : <code>Iterable.&lt;any&gt;</code>
