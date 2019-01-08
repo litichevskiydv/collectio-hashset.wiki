@@ -1,0 +1,2 @@
+## [HashSet](HashSet)
+### [.add](add)
