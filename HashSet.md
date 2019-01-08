@@ -2,7 +2,7 @@
 
 **Kind**: global class
 
-- [HashSet]
+- HashSet
   - [`new HashSet(equalityComparer)`](constructor)
   - _instance_
     - [.`size`](size) : <code>number</code>
