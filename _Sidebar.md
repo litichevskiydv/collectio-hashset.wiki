@@ -1,4 +1,5 @@
 [HashSet](HashSet)
+- [constructor](constructor)
 - [.size](size)
 - [.add(value)](add)
 - [.has(value)](has)
