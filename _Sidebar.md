@@ -8,4 +8,4 @@
 - [`.forEach(callback)`](forEach)
 - [`.entries()`](entries)
 - [`.values()`](values)
-- [`.[Symbol.iterator]()`](Symbol.iterator)
+- [`[Symbol.iterator]()`](Symbol.iterator)
