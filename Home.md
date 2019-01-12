@@ -11,6 +11,6 @@
     - [`delete(value)`](delete) : <code>boolean</code>
     - [`clear()`](clear) : <code>undefined</code>
     - [`forEach(callback)`](forEach) : <code>undefined</code>
-    - [`entries()`](entries) : <code>Iterable.&lt;[any, any]&gt;</code>
-    - [`values()`](values) : <code>Iterable.&lt;any&gt;</code>
-    - [`[Symbol.iterator]()`](Symbol.iterator) : <code>Iterable.&lt;any&gt;</code>
+    - [`entries()`](entries) : <code>Iterable&lt;[any, any]&gt;</code>
+    - [`values()`](values) : <code>Iterable&lt;any&gt;</code>
+    - [`[Symbol.iterator]()`](Symbol.iterator) : <code>Iterable&lt;any&gt;</code>
